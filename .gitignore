@@ -1,0 +1,26 @@
+# Python
+.venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+
+# macOS
+.DS_Store
+
+# Runtime outputs
+results/
+
+# PaddleOCR model cache
+.paddleocr/
+
+# IDE / Claude
+.claude/
